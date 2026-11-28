@@ -4,3 +4,4 @@
 #Temel matris hazır. Fullproud son, fullpower ilk hali ve bu ikisinin Excel çıktıları hazırlanacak olup ardından sobel aktarılacak. (25.11.20269)
 #Görüntüler hazır, özel şartların uygulanışına geçilecek. Öncesinde durum araştırılacak. (26.11.2026)
 #Ramen adlı dosya oluşturuldu ve temel hazırlandı. Sadece fonksiyon özellikleri girilecek. (26.11.2026)
+#DSSA adlı dosyada Sobel Prewitt Histogram hesap girişi tanımlandı. (28.11.2026)
